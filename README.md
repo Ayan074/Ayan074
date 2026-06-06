@@ -282,9 +282,9 @@ Purpose:   Mathematical Foundations for ML
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ayan074&show_icons=true&hide_border=true&bg_color=0a0e27&title_color=06b6d4&icon_color=7c3aed&text_color=c9d1d9&ring_color=7c3aed&count_private=true&include_all_commits=true&cache_seconds=86400" alt="Ayan's GitHub Stats"/>
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ayan074&show_icons=true&hide_border=true&bg_color=0a0e27&title_color=06b6d4&icon_color=7c3aed&text_color=c9d1d9&ring_color=7c3aed&count_private=true&include_all_commits=true&cache_seconds=86400" alt="Ayan's GitHub Stats"/>
 &nbsp;&nbsp;
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayan074&layout=compact&hide_border=true&bg_color=0a0e27&title_color=06b6d4&text_color=c9d1d9&langs_count=8&cache_seconds=86400" alt="Top Languages"/>
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ayan074&layout=compact&hide_border=true&bg_color=0a0e27&title_color=06b6d4&text_color=c9d1d9&langs_count=8&cache_seconds=86400" alt="Top Languages"/>
 
 <br/><br/>
 
