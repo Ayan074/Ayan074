@@ -37,7 +37,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="28"/> &nbsp; About Me
 
-<img align="right" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="coding gif"/>
+<img align="right" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="coding gif"/>
 
 ```yaml
 Name:       Ayan Kumar Batabyal
@@ -282,7 +282,7 @@ Purpose:   Mathematical Foundations for ML
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ayan074&show_icons=true&hide_border=true&bg_color=0a0e27&title_color=06b6d4&icon_color=7c3aed&text_color=c9d1d9&ring_color=7c3aed&count_private=true&include_all_commits=true&cache_seconds=86400" alt="Ayan's GitHub Stats"/>
+<img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ayan074&show_icons=true&hide_border=true&bg_color=0a0e27&title_color=06b6d4&icon_color=7c3aed&text_color=c9d1d9&ring_color=7c3aed&cache_seconds=86400" alt="Ayan's GitHub Stats"/>
 &nbsp;&nbsp;
 <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ayan074&layout=compact&hide_border=true&bg_color=0a0e27&title_color=06b6d4&text_color=c9d1d9&langs_count=8&cache_seconds=86400" alt="Top Languages"/>
 
