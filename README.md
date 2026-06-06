@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,20:141852,40:1e3a8a,60:7c3aed,80:06b6d4,100:0a0e27&height=240&section=header&text=Ayan%20Kumar%20Batabyal&fontSize=46&fontColor=e0e7ff&animation=fadeIn&fontAlignY=32&desc=Data%20Science%20%26%20AI%20Student%20%C2%B7%20RKMVERI&descSize=17&descAlignY=54&descAlign=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,20:141852,40:1e3a8a,60:7c3aed,80:06b6d4,100:0a0e27&height=240&section=header&text=Ayan%20Kumar%20Batabyal&fontSize=46&fontColor=e0e7ff&animation=fadeIn&fontAlignY=32&desc=Data%20Science%20%26%20AI%20Student%20%E2%80%A2%20RKMVERI&descSize=17&descAlignY=54&descAlign=50"/>
 
 <!-- ━━━━━━━━━━━━━━━━ DYNAMIC TYPING ━━━━━━━━━━━━━━━━ -->
 
@@ -25,6 +25,8 @@
   <a href="mailto:ayanbatabyal074@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   &nbsp;
   <a href="https://github.com/Ayan074"><img src="https://img.shields.io/github/followers/Ayan074?style=for-the-badge&color=7c3aed&logo=github&label=Followers" alt="Followers"/></a>
+  &nbsp;
+  <a href="https://github.com/Ayan074"><img src="https://img.shields.io/github/stars/Ayan074?style=for-the-badge&color=06b6d4&logo=github&label=Stars" alt="Stars"/></a>
 </p>
 
 </div>
@@ -35,7 +37,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="28"/> &nbsp; About Me
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="coding gif"/>
+<img align="right" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="coding gif"/>
 
 ```yaml
 Name:       Ayan Kumar Batabyal
@@ -131,15 +133,13 @@ I'm a **Data Science & Artificial Intelligence student** at **Ramakrishna Missio
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="28"/> &nbsp; Projects
 
+<!-- ──────────────────── AutoPrepAI ──────────────────── -->
+
 <div align="center">
 
-<!-- ──────────── AutoPrepAI ──────────── -->
-
-<table>
-<tr>
-<td>
-
 ### 🤖 &nbsp; [AutoPrepAI v5 — Multi-Agent Data Science Pipeline](https://github.com/Ayan074/AutoPrepAI-Autonomous-Multi-Agent-Data-Science-Pipeline-using-A2A-MCP)
+
+</div>
 
 > A multi-agent data science pipeline where **12 specialized agents** communicate via **A2A (Agent-to-Agent) Protocol** and use **MCP (Model Context Protocol)** tools — orchestrated by LLMs with self-healing reflection loops.
 
@@ -156,21 +156,17 @@ Stack:         Python · FastAPI · LangChain
   <img src="https://img.shields.io/badge/12-AI_Agents-1e3a8a?style=flat-square"/>
 </p>
 
-</td>
-</tr>
-</table>
+---
 
-<br/>
+<!-- ──────────────────── PriceScope ──────────────────── -->
 
-<!-- ──────────── PriceScope + Smart HVAC ──────────── -->
+<div align="center">
 
-<table>
-<tr>
-<td width="50%">
+### 💰 &nbsp; [PriceScope — Distributed Price Comparison Platform](https://github.com/Ayan074/PriceScope-Distributed-AI-Price-Comparison-Platform)
 
-### 💰 &nbsp; [PriceScope — Distributed Price Comparison](https://github.com/Ayan074/PriceScope-Distributed-AI-Price-Comparison-Platform)
+</div>
 
-> **Multi-source distributed** price comparison platform with Celery workers, circuit breakers, and intelligent product ranking.
+> **Multi-source distributed** price comparison platform with Celery workers, circuit breakers, and intelligent product ranking across 5 major retailers.
 
 ```
 Stack:     FastAPI · Celery · Redis
@@ -184,12 +180,17 @@ Pattern:   Microservices + Circuit Breaker
   <img src="https://img.shields.io/badge/Distributed-Workers-1e3a8a?style=flat-square"/>
 </p>
 
-</td>
-<td width="50%">
+---
+
+<!-- ──────────────────── Smart HVAC ──────────────────── -->
+
+<div align="center">
 
 ### 🏢 &nbsp; [Smart HVAC — Deep RL Energy Optimization](https://github.com/Ayan074/An-Intelligent-Energy-Brain-for-Smart-Buildings-Smart-HVAC-Project)
 
-> **Deep Q-Network** agent for optimizing indoor comfort & energy efficiency using a physics-based digital twin simulation.
+</div>
+
+> **Deep Q-Network** agent for optimizing indoor comfort & energy efficiency using a physics-based digital twin simulation with real-time Streamlit dashboard.
 
 ```
 Stack:     DQN · Digital Twin · Streamlit
@@ -203,21 +204,17 @@ Domain:    Smart Building Energy Systems
   <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=flat-square"/>
 </p>
 
-</td>
-</tr>
-</table>
+---
 
-<br/>
+<!-- ──────────────────── Gait Recognition ──────────────────── -->
 
-<!-- ──────────── Gait Recognition + Others ──────────── -->
-
-<table>
-<tr>
-<td width="50%">
+<div align="center">
 
 ### 🚶 &nbsp; [Gait Recognition — Biometric Identification](https://github.com/Ayan074/Deep-Learning-Based-Multi-View-Gait-Recognition-for-Human-Identification)
 
-> Identifies individuals by **walking patterns** using CNNs with temporal feature aggregation on multi-view gait data.
+</div>
+
+> Identifies individuals by **walking patterns** using CNNs with temporal feature aggregation on multi-view gait data from the CASIA-B dataset.
 
 ```
 Model:     Convolutional Neural Network
@@ -230,12 +227,17 @@ Method:    Temporal Aggregation
   <img src="https://img.shields.io/badge/CASIA--B-Dataset-1e3a8a?style=flat-square"/>
 </p>
 
-</td>
-<td width="50%">
+---
+
+<!-- ──────────────────── Titanic ──────────────────── -->
+
+<div align="center">
 
 ### 🚢 &nbsp; [Titanic Survival Prediction](https://github.com/Ayan074/Titanic-survival--Prediction)
 
-> End-to-end ML classification with feature engineering, SMOTE for class imbalance, and SVM achieving **83.24% accuracy**.
+</div>
+
+> End-to-end ML classification with feature engineering, SMOTE for class imbalance, and SVM achieving **83.24% accuracy** and **86.96% ROC-AUC**.
 
 ```
 Type:      Classification
@@ -246,13 +248,31 @@ Focus:     Feature Engineering + SMOTE
 <p align="center">
   <img src="https://img.shields.io/badge/ML-Classification-F7931E?style=flat-square"/>
   <img src="https://img.shields.io/badge/Feature-Engineering-059669?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Accuracy-83.24%25-7c3aed?style=flat-square"/>
 </p>
 
-</td>
-</tr>
-</table>
+---
+
+<!-- ──────────────────── Linear Algebra ──────────────────── -->
+
+<div align="center">
+
+### 🔢 &nbsp; [Linear Algebra & Matrix Computation](https://github.com/Ayan074/Linear-Algebra-and--Matrix-Computation)
 
 </div>
+
+> Python implementations of core linear algebra operations and matrix computation algorithms — built as part of mathematical foundations coursework.
+
+```
+Language:  Python
+Domain:    Linear Algebra · Matrix Operations
+Purpose:   Mathematical Foundations for ML
+```
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linear_Algebra-Mathematics-1e3a8a?style=flat-square"/>
+</p>
 
 ---
 
@@ -262,25 +282,19 @@ Focus:     Feature Engineering + SMOTE
 
 <div align="center">
 
-<a href="https://github.com/Ayan074">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ayan074&show_icons=true&hide_border=true&bg_color=0a0e27&title_color=06b6d4&icon_color=7c3aed&text_color=c9d1d9&ring_color=7c3aed&count_private=true&include_all_commits=true" alt="Ayan's GitHub Stats"/>
-  &nbsp;&nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayan074&layout=compact&hide_border=true&bg_color=0a0e27&title_color=06b6d4&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
-</a>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Ayan074&show_icons=true&hide_border=true&bg_color=0a0e27&title_color=06b6d4&icon_color=7c3aed&text_color=c9d1d9&ring_color=7c3aed&count_private=true&include_all_commits=true&cache_seconds=86400" alt="Ayan's GitHub Stats"/>
+&nbsp;&nbsp;
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayan074&layout=compact&hide_border=true&bg_color=0a0e27&title_color=06b6d4&text_color=c9d1d9&langs_count=8&cache_seconds=86400" alt="Top Languages"/>
 
 <br/><br/>
 
-<!-- Streak Stats -->
-<a href="https://github.com/Ayan074">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ayan074&hide_border=true&background=0a0e27&stroke=1e3a8a&ring=7c3aed&fire=06b6d4&currStreakLabel=06b6d4&sideLabels=c9d1d9&currStreakNum=e0e7ff&sideNums=e0e7ff&dates=4b5563" alt="GitHub Streak"/>
-</a>
+<!-- Streak Stats — using reliable demolab.com host -->
+<img src="https://streak-stats.demolab.com/?user=Ayan074&hide_border=true&background=0a0e27&stroke=1e3a8a&ring=7c3aed&fire=06b6d4&currStreakLabel=06b6d4&sideLabels=c9d1d9&currStreakNum=e0e7ff&sideNums=e0e7ff&dates=4b5563" alt="GitHub Streak"/>
 
 <br/><br/>
 
 <!-- Activity Graph -->
-<a href="https://github.com/Ayan074">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayan074&bg_color=0a0e27&color=06b6d4&line=7c3aed&point=06b6d4&area_color=1e3a8a&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph"/>
-</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ayan074&bg_color=0a0e27&color=06b6d4&line=7c3aed&point=06b6d4&area_color=1e3a8a&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph"/>
 
 </div>
 
@@ -292,9 +306,7 @@ Focus:     Feature Engineering + SMOTE
 
 <div align="center">
 
-<a href="https://github.com/Ayan074">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ayan074&theme=algolia&no-bg=true&no-frame=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
-</a>
+<img src="https://github-profile-trophy.vercel.app/?username=Ayan074&theme=algolia&no-bg=true&no-frame=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
 
 </div>
 
@@ -341,6 +353,8 @@ Focus:     Feature Engineering + SMOTE
 <!-- ━━━━━━━━━━━━━━━━━━ FOOTER ━━━━━━━━━━━━━━━━━━ -->
 
 <div align="center">
+
+<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,20:141852,40:1e3a8a,60:7c3aed,80:06b6d4,100:0a0e27&height=120&section=footer"/>
 
