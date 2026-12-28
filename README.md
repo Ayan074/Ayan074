@@ -127,7 +127,10 @@ flowchart LR
 <div align="center">
 
 <!-- STATS-CARDS-START -->
-<!-- Auto-populated by .github/workflows/update-stats.yml with live local SVGs (zero third-party Vercel errors). -->
+<img width="48%" src="./assets/stats-card.svg" alt="GitHub Stats"/>
+&nbsp;
+<img width="48%" src="./assets/languages-card.svg" alt="Most Used Languages"/>
+<br/><br/>
 <!-- STATS-CARDS-END -->
 
 <img src="https://streak-stats.demolab.com/?user=Ayan074&hide_border=true&background=0a0e27&stroke=1e3a8a&ring=7c3aed&fire=06b6d4&currStreakLabel=06b6d4&sideLabels=c9d1d9&currStreakNum=e0e7ff&sideNums=e0e7ff&dates=64748b" alt="GitHub Streak"/>
