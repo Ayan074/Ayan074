@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none" role="img" aria-label="Ayan Kumar Batabyal - M.Sc. Data Science and AI at RKMVERI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="48%" stop-color="#0d1533"/>
+      <stop offset="100%" stop-color="#091224"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(190 60) rotate(25) scale(340 190)">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 70) rotate(-20) scale(350 200)">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b1a" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#1e3a8a"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="78%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#070b1a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="340" y1="68" x2="860" y2="125" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="185" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveBack" x1="0" y1="175" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#1e3a8a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="240" rx="16"/>
+    </clipPath>
+    <pattern id="dotGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.10"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Background -->
+    <rect width="1200" height="240" fill="url(#bg)"/>
+    <rect width="1200" height="240" fill="url(#dotGrid)"/>
+    <rect width="1200" height="240" fill="url(#glowLeft)"/>
+    <rect width="1200" height="240" fill="url(#glowRight)"/>
+
+    <!-- Subtle graph/constellation lines (left) -->
+    <g stroke="#7c3aed" stroke-opacity="0.22" stroke-width="1.2">
+      <line x1="88" y1="74" x2="156" y2="112"/>
+      <line x1="156" y1="112" x2="118" y2="164"/>
+      <line x1="156" y1="112" x2="228" y2="86"/>
+      <line x1="228" y1="86" x2="196" y2="148"/>
+      <line x1="88" y1="74" x2="228" y2="86" stroke-opacity="0.12"/>
+    </g>
+    <g fill="#a78bfa" fill-opacity="0.55">
+      <circle cx="88" cy="74" r="3"/>
+      <circle cx="156" cy="112" r="3.5"/>
+      <circle cx="118" cy="164" r="2.5"/>
+      <circle cx="228" cy="86" r="2.5"/>
+      <circle cx="196" cy="148" r="2"/>
+    </g>
+
+    <!-- Subtle graph/constellation lines (right) -->
+    <g stroke="#06b6d4" stroke-opacity="0.22" stroke-width="1.2">
+      <line x1="1110" y1="68" x2="1038" y2="108"/>
+      <line x1="1038" y1="108" x2="1082" y2="158"/>
+      <line x1="1038" y1="108" x2="964" y2="78"/>
+      <line x1="964" y1="78" x2="998" y2="144"/>
+      <line x1="1110" y1="68" x2="964" y2="78" stroke-opacity="0.12"/>
+    </g>
+    <g fill="#22d3ee" fill-opacity="0.55">
+      <circle cx="1110" cy="68" r="3"/>
+      <circle cx="1038" cy="108" r="3.5"/>
+      <circle cx="1082" cy="158" r="2.5"/>
+      <circle cx="964" cy="78" r="2.5"/>
+      <circle cx="998" cy="144" r="2"/>
+    </g>
+
+    <!-- Bottom layered waves -->
+    <path d="M0 198 C 220 162, 420 226, 650 192 C 880 158, 1040 218, 1200 184 L 1200 240 L 0 240 Z" fill="url(#waveBack)"/>
+    <path d="M0 208 C 260 232, 470 174, 720 204 C 930 228, 1070 182, 1200 198 L 1200 240 L 0 240 Z" fill="url(#waveGrad)"/>
+
+    <!-- Top subtle eyebrow pill -->
+    <rect x="485" y="34" width="230" height="26" rx="13" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-opacity="0.8"/>
+    <circle cx="505" cy="47" r="3.5" fill="#22d3ee"/>
+    <text x="608" y="51.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">DATA SCIENCE &amp; AI</text>
+
+    <!-- Main name -->
+    <text x="600" y="116" text-anchor="middle" fill="url(#titleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.6">Ayan Kumar Batabyal</text>
+
+    <!-- Subtitle -->
+    <text x="600" y="152" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="0.2">
+      <tspan fill="#e2e8f0">M.Sc. Data Science &amp; AI @ RKMVERI</tspan>
+      <tspan fill="#475569">  ·  </tspan>
+      <tspan fill="#67e8f9">LLMs</tspan>
+      <tspan fill="#475569"> · </tspan>
+      <tspan fill="#c4b5fd">Agentic AI</tspan>
+      <tspan fill="#475569"> · </tspan>
+      <tspan fill="#67e8f9">Distributed Systems</tspan>
+    </text>
+
+    <!-- Crisp bottom accent hairline -->
+    <rect x="0" y="237" width="1200" height="3" fill="url(#accentLine)"/>
+  </g>
+
+  <!-- Outer subtle frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="15.5" stroke="#334155" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" fill="none" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b1a"/>
+      <stop offset="50%" stop-color="#0d1533"/>
+      <stop offset="100%" stop-color="#091224"/>
+    </linearGradient>
+    <linearGradient id="fwave1" x1="0" y1="0" x2="1200" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="fwave2" x1="0" y1="0" x2="1200" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#1e3a8a" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="ftopline" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b1a" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#06b6d4"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="78%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#070b1a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="1200" height="90" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="90" fill="url(#fbg)"/>
+    <path d="M0 36 C 240 68, 480 6, 740 42 C 950 70, 1080 22, 1200 34 L 1200 90 L 0 90 Z" fill="url(#fwave2)"/>
+    <path d="M0 50 C 260 18, 520 76, 780 42 C 980 18, 1090 58, 1200 44 L 1200 90 L 0 90 Z" fill="url(#fwave1)"/>
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#ftopline)"/>
+    <text x="600" y="54" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="0.8">Built for clarity · Grounded in real projects · Ayan Kumar Batabyal</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="88.5" rx="13.5" stroke="#334155" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>

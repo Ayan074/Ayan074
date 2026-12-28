@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,40:1e3a8a,72:7c3aed,100:06b6d4&height=200&section=header&text=Ayan%20Kumar%20Batabyal&fontSize=44&fontColor=e0e7ff&animation=fadeIn&fontAlignY=36&desc=M.Sc.%20Data%20Science%20%26%20AI%20%40%20RKMVERI%20%7C%20LLMs%20%C2%B7%20Agentic%20AI%20%C2%B7%20Distributed%20Systems&descSize=16&descAlignY=60&descAlign=50" alt="Ayan Kumar Batabyal"/>
+<img width="100%" src="./assets/hero-banner.svg" alt="Ayan Kumar Batabyal — M.Sc. Data Science & AI at RKMVERI"/>
 
 <br/>
 
@@ -126,19 +126,16 @@ flowchart LR
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Ayan074&show_icons=true&hide_border=true&bg_color=0a0e27&title_color=06b6d4&icon_color=7c3aed&text_color=c9d1d9&ring_color=06b6d4&cache_seconds=86400" alt="Ayan's GitHub Stats"/>
-&nbsp;&nbsp;
-<img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Ayan074&layout=compact&hide_border=true&bg_color=0a0e27&title_color=06b6d4&text_color=c9d1d9&langs_count=8&cache_seconds=86400" alt="Top Languages"/>
-
-<br/><br/>
+<!-- STATS-CARDS-START -->
+<!-- Auto-populated by .github/workflows/update-stats.yml with live local SVGs (zero third-party Vercel errors). -->
+<!-- STATS-CARDS-END -->
 
 <img src="https://streak-stats.demolab.com/?user=Ayan074&hide_border=true&background=0a0e27&stroke=1e3a8a&ring=7c3aed&fire=06b6d4&currStreakLabel=06b6d4&sideLabels=c9d1d9&currStreakNum=e0e7ff&sideNums=e0e7ff&dates=64748b" alt="GitHub Streak"/>
 
 <br/>
 
 <sub>
-  All metrics are fetched live from GitHub APIs (nothing hardcoded). Numbers may differ slightly between cards because they query different scopes:
-  <b>Stats card</b> counts public default-branch commits in the current year · <b>Streak card</b> counts all public contribution-calendar activity (commits, PRs, issues, repo creation).
+  All metrics are fetched live from GitHub APIs (nothing hardcoded). Stats &amp; language SVGs are generated directly inside this repo via GitHub Actions using <code>GITHUB_TOKEN</code> (no shared Vercel rate limits); Streak reflects your public contribution calendar.
 </sub>
 
 </div>
@@ -157,6 +154,6 @@ flowchart LR
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e27,40:1e3a8a,72:7c3aed,100:06b6d4&height=110&section=footer" alt="Footer"/>
+<img width="100%" src="./assets/footer-banner.svg" alt="Footer"/>
 
 </div>
